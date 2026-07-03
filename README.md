@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**five-cats-ing/five-cats-ing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐈 Five Cats
 
-Here are some ideas to get you started:
+Living together.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Project
+
+### 🧵 Pattern Office
+
+패턴사가 쓰려고 만든 패턴사 업무 관리 시스템
+
+## Philosophy
+
+기억보다 기록
+
+기능보다 업무
+
+사용자가 실제로 쓰는 제품을 만든다.
