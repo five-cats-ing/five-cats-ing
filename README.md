@@ -5,10 +5,7 @@
 Living together.
 
 ## Current Project
-
-### 🧵 Pattern Office
-
-패턴사가 쓰려고 만든 패턴사 업무 관리 시스템
+?
 
 ## Philosophy
 
